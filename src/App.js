@@ -20,6 +20,7 @@ function Counter() {
   };
 
   return (
+    
     <div style={{
       border: '2px solid #ddd',
       borderRadius: '10px',
